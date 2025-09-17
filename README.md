@@ -1,4 +1,4 @@
-# javascript-workshop
+# JavaScript Workshop
 
 A hands-on workshop for mastering JavaScript and its vibrant ecosystem through practical exercises, projects, and code snippets. 
 
@@ -12,3 +12,4 @@ JavaScript is broadly categorized as a **scripting language**, or an **interpret
 
 ## Workshops
 - [Hoisting in JavaScript](./workshops/hoisting-in-javascript/)
+- [What is JIT in JavaScript?](./workshops/what-is-jit/)
